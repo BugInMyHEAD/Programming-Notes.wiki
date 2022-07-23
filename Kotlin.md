@@ -10,7 +10,7 @@ https://kotlinlang.org/docs/inline-functions.html#reified-type-parameters
 힌트: Java에서 inline fun을 inline할 수 있을까?
 
 ```inline```을 붙이면 Kotlin compiler는 fun을 call하는 bytecode를 삽입하는 것이 아니라, 구현한 bytecode 전체를 inline, embed한다. 단, 이는 caller source code가 Kotlin으로 작성되었을 때 가능한 것이다.  
-Java는 Kotlin 구현을 알 수 없기 때문에 inline fun의 실행 속도 이점을 활용할 수는 없다. 그럼에도 상호운용을 위해 call 할 수는 있어야지? Kotlin compiler는 Java가 inline fun을 call할 수 있도록 class 파일을 생성한다. Java에서 call하면 Kotlin에서와 달리 functor 객체가 생성된다.  
+Java는 Kotlin 구현을 알 수 없기 때문에 inline fun의 functor 객체를 생성하지 않는 실행 속도 이점을 활용할 수는 없다. 그럼에도 상호운용을 위해 호출할 수는 있어야지? Kotlin compiler는 Java가 inline fun을 call할 수 있도록 class 파일을 생성한다. Inlined bytecode가 아니라 일반 메서드 호출로 실행할 수 있게 된다.  
 
 ```reified```를 사용할지 말지를 고민한다는 것은 type variable이 있다는 것이고, 따라서 이 inline fun은 generic fun이다.  
 reified를 사용하지 않은 inline fun이 Java에서 call되어 inline되지 않고 일반 메서드로 동작하고, functor 객체를 전달받았다고 하자. 여기서 Java generics 구현의 한계인 type erasure의 쓴맛을 보게 된다.  
