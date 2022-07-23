@@ -7,7 +7,7 @@ https://kotlinlang.org/docs/inline-functions.html#reified-type-parameters
 일반적인 inline fun보다 상위호환인 이 기능이 왜 기본값이 아닐까? 둘은 왜 구별되어야 할까? reified라는 키워드를 사용하지 않을 때의 이점이 있어야 할 것이다.  
 
 **Java에서 reified를 쓴 inline fun은 실행할 수 없다**  
-힌트: Java에서는 inline fun을 inline할 수 있을까?
+힌트: Java에서 inline fun을 inline할 수 있을까?
 
 ```inline```을 붙이면 Kotlin compiler는 fun을 call하는 bytecode를 삽입하는 것이 아니라, 구현한 bytecode 전체를 inline, embed한다. 단, 이는 caller source code가 Kotlin으로 작성되었을 때 가능한 것이다.  
 Java는 Kotlin 구현을 알 수 없기 때문에 inline fun의 실행 속도 이점을 활용할 수는 없다. 그럼에도 상호운용을 위해 call 할 수는 있어야지? Kotlin compiler는 Java가 inline fun을 call할 수 있도록 class 파일을 생성한다. 즉, Java에서는 Kotlin에서와 달리 functor 객체가 생성된다.  
