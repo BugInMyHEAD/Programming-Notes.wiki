@@ -13,7 +13,7 @@ https://kotlinlang.org/docs/inline-functions.html#reified-type-parameters
 Java는 Kotlin 구현을 알 수 없기 때문에 inline fun의 functor 객체를 생성하지 않는 실행 속도 이점을 활용할 수는 없다. 그럼에도 상호운용을 위해 호출할 수는 있어야지? Kotlin compiler는 Java가 inline fun을 call할 수 있도록 class 파일을 생성한다. Inlined bytecode가 아니라 일반 메서드 호출로 실행할 수 있게 된다.  
 
 ```reified```를 사용할지 말지를 고민한다는 것은 type variable이 있다는 것이고, 따라서 이 inline fun은 generic fun이다.  
-reified를 사용하지 않은 inline fun이 Java에서 call되어 inline되지 않고 일반 메서드로 동작하고, functor 객체를 전달받았다고 하자. 여기서 Java generics 구현의 한계인 type erasure의 쓴맛을 보게 된다.  
+reified를 사용하지 않은 inline fun이 Java에서 호출되어 inline되지 않고 일반 메서드로 동작하고, functor 객체를 전달받았다고 하자. 여기서 Java generics 구현의 한계인 type erasure의 쓴맛을 보게 된다.  
 전달받은 functor에 쓰인 generic type variable은 runtime에 사라져 있다. 타입 검사를 할 수 있을까? 그냥은 못한다. Java 코드에서 흔히 보듯이 Class 객체도 전달받아야만 한다.
 
 ```reified```는 코드를 callee에 복붙할 때, type variable에 넣은 type도 복붙해서, type erasure를 극복하기 위한 저 Java 코드에서의 boilerplate를 제거한다. 
