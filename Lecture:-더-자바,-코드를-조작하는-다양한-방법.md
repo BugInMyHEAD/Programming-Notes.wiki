@@ -4,7 +4,7 @@ https://www.inflearn.com/course/the-java-code-manipulation/dashboard
 https://docs.google.com/document/d/11zgALhqn3igwfs4xc9cYdRPlyS84M6ba_6xz0I2M-Ik/edit  
 이 문서는 일부 복잡한 개념을 서술했을 뿐 강의의 모든 것을 담지 않음
 
-# 참고할 다른 문서
+# 참고할만한 다른 문서
 https://github.com/rnjstjdgh/MyBlog-v-2/wiki/%EC%9E%90%EB%B0%94-%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EC%84%B1%EB%8A%A5-%EB%B0%8F-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EA%B4%80%EB%A6%AC%28JVM%29  
 
 # 자바, JVM, JDK 그리고 JRE
