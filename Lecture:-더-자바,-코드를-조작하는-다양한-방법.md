@@ -1,4 +1,8 @@
-https://docs.google.com/document/d/11zgALhqn3igwfs4xc9cYdRPlyS84M6ba_6xz0I2M-Ik/edit
+# Inflearn Lecture
+
+https://www.inflearn.com/course/the-java-code-manipulation/dashboard  
+https://docs.google.com/document/d/11zgALhqn3igwfs4xc9cYdRPlyS84M6ba_6xz0I2M-Ik/edit  
+이 문서는 일부 복잡한 개념을 서술했을 뿐 강의의 모든 것을 담지 않음
 
 # 자바, JVM, JDK 그리고 JRE
 
