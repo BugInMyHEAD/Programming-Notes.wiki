@@ -24,3 +24,11 @@ ByteBuddy의 TypePool을 이용하여 class를 직접 읽지 않을 수는 있�
 애플리케이션이 시작되기 전에 바이트코드를 조작하는 작업을 해줄 에이전트: javaagent
 시작시 붙이는 방식: premain
 동적으로 붙이는 방식: agentmain
+
+ByteBuddy의 AgentBuilder를 이용하여 메서드를 가로채서 조작
+agent를 jar로 패키징하면서 이것을 실행하도록 설정  
+\<manifestEntries>  
+  \<Premain-Class>  
+  \<Can-Redefine-Classes>  
+  \<Can-Retransform-Classes>  
+\</manifestEntries>  
