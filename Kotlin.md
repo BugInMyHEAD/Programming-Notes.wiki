@@ -23,7 +23,11 @@ reified를 사용하지 않은 inline fun이 Java에서 호출되어 inline되�
 
 Kotlin은 최초 Java 1.6과의 호환성 제공을 목적으로 하였다. Java 1.6에서는 interface의 default method 지원이 없다.  
 DefaultImpls는 이 default method들을 구현하는 자동 생성된 class로, Kotlin만이라도 default method를 사용할 수 있도록 JVM 수준 호환성을 제공한다. Java에서 직접 접근하는 것도 가능하다.  
-default method를 지원하는 Java 1.8에서 default method가 있는 Kotlin interface를 구현하려 할 때 모든 method를 다 override 해야 하는 문제가 있다. 1.6과의 호환성을 버린다면, ```-XJvm-dfault=all``` 또는 ```-XJvm-dfault=all-compatibility``` 컴파일러 인자를 사용할 수 있다.  
+default method를 지원하는 Java 1.8에서 default method가 있는 Kotlin interface를 구현하려 할 때 모든 method를 다 override 해야 하는 문제가 있다. 1.6과의 호환성을 버린다면, ```-XJvm-default=all``` 또는 ```-XJvm-default=all-compatibility``` 컴파일러 인자를 사용할 수 있다.  
+
+- all 옵션은 DefaultImpls 클래스를 생성하지 않아 이 DefaultImpls를 의존하는 Java 소스 코드를 변경해야 한다.  
+- all-compatibility 옵션은 default method와 DefaultImpls 클래스 둘 다 만들기 때문에 바이트코드 크기가 증가한다.  
+
 https://blog.jetbrains.com/kotlin/2020/07/kotlin-1-4-m3-generating-default-methods-in-interfaces/  
 
 
