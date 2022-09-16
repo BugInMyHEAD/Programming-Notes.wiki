@@ -29,6 +29,7 @@ default method를 지원하는 Java 1.8에서 default method가 있는 Kotlin in
 - all-compatibility 옵션은 default method와 DefaultImpls 클래스 둘 다 만들기 때문에 바이트코드 크기가 증가한다.  
 
 https://blog.jetbrains.com/kotlin/2020/07/kotlin-1-4-m3-generating-default-methods-in-interfaces/  
+https://kotlinlang.org/docs/gradle.html#attributes-common-to-jvm-js-and-js-dce  
 
 
 # 알아야 bug를 막을 수 있다
