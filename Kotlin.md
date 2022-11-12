@@ -26,6 +26,7 @@ DefaultImpls는 이 default method들을 구현하는 자동 생성된 class로,
 default method를 지원하는 Java 1.8에서 default method가 있는 Kotlin interface를 구현하려 할 때 모든 method를 다 override 해야 하는 문제가 있다. 1.6과의 호환성을 버린다면, ```-XJvm-default=all``` 또는 ```-XJvm-default=all-compatibility``` 컴파일러 인자를 사용할 수 있다.  
 
 ```groovy
+// Gradle
 kotlinOptions {
     freeCompilerArgs += '-Xjvm-default=all'
 }
