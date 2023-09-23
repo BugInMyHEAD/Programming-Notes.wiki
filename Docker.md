@@ -1,6 +1,6 @@
 # Concepts and Terms
 
-Container  
+### Container  
 you don't need to rely on what's installed on the host.  
 unit for distributing and testing your application.  
 Docker uses a client-server architecture.  
@@ -10,7 +10,7 @@ A container is a runnable instance of an image.
 You can connect a container to one or more networks, 
 attach storage to it, or even create a new image based on its current state.  
 
-Image  
+### Image  
 An image is a read-only template with instructions for creating a Docker container.  
 You might create your own images or 
 you might only use those created by others and published in a registry.  
